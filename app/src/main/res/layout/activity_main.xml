@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F8F9FA">
+
+    <!-- Un titre accueillant pour notre application -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mon Répertoire Intelligent"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Première étape : Importer les contacts du téléphone -->
+    <Button
+        android:id="@+id/bouton_importer_mes_contacts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Charger mes contacts locaux"
+        android:backgroundTint="#27AE60"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:textAllCaps="false"
+        android:textSize="16sp" />
+
+    <!-- Deuxième étape : Sauvegarder sur le serveur -->
+    <Button
+        android:id="@+id/bouton_sauvegarder_sur_le_cloud"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Synchroniser en ligne"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#2980B9"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:textAllCaps="false"
+        android:textSize="16sp" />
+
+    <!-- Une petite séparation visuelle -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#D5D8DC"
+        android:layout_marginVertical="24dp" />
+
+    <!-- Section de recherche personnalisée -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trouver un contact en ligne :"
+        android:textColor="#7F8C8D"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/champ_saisie_recherche_nom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez un nom ou un numéro..."
+        android:padding="12dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/bouton_lancer_la_recherche_serveur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Démarrer la recherche"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#E67E22"
+        android:textColor="@android:color/white"
+        android:textAllCaps="false" />
+
+    <!-- L'espace où s'affiche la liste des résultats -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/ma_liste_de_contacts_personnalisee"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
